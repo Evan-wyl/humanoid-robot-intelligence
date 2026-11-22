@@ -13,7 +13,7 @@ Humanoid would be the best embodiment of Artificial Super Intelligence.
 - **[New!]** Add the new part of [Survey](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/survey.md)
 - **[New!]** Add the new part of [Data](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/data)
 - **[New!]** Add the new part of [Cross Embodiment Transfer](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/cross-embodiment-transfer.md)
-- **[New!]** Add the new part of [Multi Agent Interaction](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/multi-agent-interaction.md)
+- **[New!]** Add the new part of [Whole Body Intelligence](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/whole-body-intelligence.md)
 
 
 
