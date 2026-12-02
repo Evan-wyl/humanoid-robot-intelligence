@@ -4,6 +4,8 @@
 
 ### 2026
 
+[2026] [Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863)
+
 [2026] [ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control](https://arxiv.org/abs/2611.25778)
 
 [2026] [SeeBFMBehavior Foundation Model That Sees](https://capfab.github.io/seebfm-media/seebfm.pdf)

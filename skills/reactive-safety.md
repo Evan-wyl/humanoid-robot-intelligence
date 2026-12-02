@@ -2,6 +2,8 @@
 
 ### 2026
 
+[2026] [Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids](https://arxiv.org/abs/2611.38538)
+
 [2026] [Not an Accident: Exploiting Safety Filter Inadequacy in Humanoid Robots](https://arxiv.org/abs/2610.31923)
 
 [2026] [Test-Time Motion Steering for Perceptive Humanoid Fall Recovery](https://arxiv.org/abs/2610.30061)

@@ -2,6 +2,14 @@
 
 ### 2026
 
+[2026] [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488)
+
+[2026] [FMP: Flow-Matching Motion Prior for Humanoid Control](https://arxiv.org/abs/2611.38630)
+
+[2026] [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413)
+
+[2026] [BARE: Body-Aware Reflexive Evasion for Humanoid Robots](https://arxiv.org/abs/2611.32642)
+
 [2026] [Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning](https://arxiv.org/abs/2611.26054)
 
 [2026] [Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids](https://arxiv.org/abs/2610.40003)

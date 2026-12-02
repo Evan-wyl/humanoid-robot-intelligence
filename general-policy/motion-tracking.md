@@ -2,6 +2,20 @@
 
 ### 2026
 
+[2026] [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643)
+
+[2026] [Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation](https://arxiv.org/abs/2611.41517)
+
+[2026] [Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking](https://arxiv.org/abs/2611.40248)
+
+[2026] [HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours](https://arxiv.org/abs/2611.39976)
+
+[2026] [COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking](https://arxiv.org/abs/2611.35808)
+
+[2026] [Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules](https://arxiv.org/abs/2611.35124)
+
+[2026] [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944)
+
 [2026] [QTOP: Scaling Humanoid Motion Tracking with Quantile Critics](https://arxiv.org/abs/2611.20791)
 
 [2026] [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888)

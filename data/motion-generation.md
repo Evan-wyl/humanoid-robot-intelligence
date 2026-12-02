@@ -2,9 +2,9 @@
 
 ### 2026
 
+[2026] [HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA](https://arxiv.org/abs/2611.36260)
 
-
-
+[2026] [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519)
 
 ### 2025
 
