@@ -2,6 +2,12 @@
 
 ### 2026
 
+[2026] [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074)
+
+[2026] [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747)
+
+[2026] [Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain](https://arxiv.org/abs/2612.02168)
+
 [2026] [Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://arxiv.org/abs/2611.41771)
 
 [2026] [FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion](https://arxiv.org/abs/2611.41600)

@@ -2,6 +2,8 @@
 
 ### 2026
 
+[2026] [Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control](https://arxiv.org/abs/2612.03794)
+
 [2026] [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488)
 
 [2026] [FMP: Flow-Matching Motion Prior for Humanoid Control](https://arxiv.org/abs/2611.38630)

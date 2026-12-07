@@ -2,6 +2,8 @@
 
 ### 2026
 
+[2026] [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
+
 [2026] [Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2611.39356)
 
 [2026] [Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline](https://arxiv.org/abs/2611.37971)

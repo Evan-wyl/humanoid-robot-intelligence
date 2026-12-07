@@ -2,6 +2,14 @@
 
 ### 2026
 
+[2026] [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087)
+
+[2026] [MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)
+
+[2026] [Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](https://arxiv.org/abs/2612.05318)
+
+[2026] [Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)
+
 [2026] [HoloMotion-2 Technical Report](https://arxiv.org/abs/2611.41643)
 
 [2026] [Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation](https://arxiv.org/abs/2611.41517)

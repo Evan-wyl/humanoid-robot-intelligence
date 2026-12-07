@@ -2,6 +2,8 @@
 
 ### 2026
 
+[2026] [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
+
 [2026] [MotionSkill: From Bipedal Motion Video to Control across Embodiments](https://arxiv.org/abs/2611.16346)
 
 [2026] [Morphology-Conditioned World Model and Policy Sharing Across Humanoids](https://lzyang2000.github.io/morphmimic/static/morphmimic.pdf)
