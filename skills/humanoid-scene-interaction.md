@@ -2,6 +2,14 @@
 
 ### 2026
 
+[2026] [Reflexshield: force-estimated action blending for compliant humanoid control](https://arxiv.org/abs/2612.16264)
+
+[2026] [AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction](https://arxiv.org/abs/2612.07435)
+
+[2026] [Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction](https://arxiv.org/abs/2612.12429)
+
+[2026] [Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control](https://arxiv.org/abs/2612.12764)
+
 [2026] [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
 
 [2026] [Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2611.39356)

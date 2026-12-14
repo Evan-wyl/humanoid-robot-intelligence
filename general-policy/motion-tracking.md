@@ -2,6 +2,12 @@
 
 ### 2026
 
+[2026] [TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)
+
+[2026] [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317)
+
+[2026] [Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot](https://arxiv.org/abs/2612.09601)
+
 [2026] [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087)
 
 [2026] [MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)
