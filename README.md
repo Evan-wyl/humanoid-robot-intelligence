@@ -4,56 +4,74 @@
 
 Humanoid would be the best embodiment of Artificial Super Intelligence.
 
----
+## Paper index
 
-- **[New!]** Add the new part of [Autonomous Policy](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/autonomous-policy.md)
-- **[New!]** Add the new part of [Benchmark](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/benchmark.md)
-- **[New!]** Add the new part of [Sim-to-Real](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/sim-to-real.md)
-- **[New!]** Add the new part of [World Models](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/world-models.md)
-- **[New!]** Add the new part of [Survey](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/survey.md)
-- **[New!]** Add the new part of [Data](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/data)
-- **[New!]** Add the new part of [Cross Embodiment Transfer](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/cross-embodiment-transfer.md)
-- **[New!]** Add the new part of [Whole Body Intelligence](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/whole-body-intelligence.md)
+Browse by research contribution. Start with [Surveys](evaluation/surveys.md) for an overview or [Benchmarks](evaluation/benchmarks.md) for evaluation tasks and metrics. A paper may appear in more than one topic when it contributes to both.
 
+### Data and motion processing
 
+- [Datasets](data/datasets.md)
+- [Training Data Generation](data/data-generation.md)
+- [Human Motion Recovery](data/motion-recovery.md)
+- [Motion Editing](data/motion-editing.md)
+- [Applications of Motion Editing](data/applications-of-motion-editing.md)
+- [Motion Retargeting](data/motion-retargeting.md)
+- [Impact of Data](data/impact-of-data.md)
 
+### Models
 
-## 1. Papers
+- [Behavior Foundation Models](models/behavior-foundation-models.md)
+- [Vision-Language-Action Models](models/vision-language-action.md)
+- [World Models](models/world-models.md)
+- [World-Action Models](models/world-action-models.md)
+- [Generalist](models/generalist.md)
 
-### Skills
+### Control
 
-- [Humanoid Scene Interaction](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/humanoid-scene-interaction.md)
-- [Loco-manipulation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/loco-manipulation.md)
-- [Locomotion](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/locomotion.md)
-- [Manipulation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/manipulation.md)
-- [Navigation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/navigation.md)
-- [Perception](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/perception.md)
-- [Reactive Safety](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/reactive-safety.md)
-- [Running](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/running.md)
-- [Stand Up](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/stand-up.md)
-- [Whole Body Control](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/skills/whole-body-control.md)
+- [Motion Generation](control/motion-generation.md)
+- [Motion Tracking](control/motion-tracking.md)
+- [Whole-Body Control](control/whole-body-control.md)
+- [Teleoperation](control/teleoperation.md)
+- [Autonomous Policy](control/autonomous-policy.md)
+- [Long-Horizon Control](control/long-horizon-control.md)
+- [Whole-Body Intelligence](control/whole-body-intelligence.md)
 
-### General Policy
+### Robot skills
 
-- [Behavior Foundation Model](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/general-policy/behavior-foundation-model.md)
-- [Motion Generation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/general-policy/motion-generation.md)
-- [Motion Tracking](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/general-policy/motion-tracking.md)
-- [Teleoperation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/general-policy/teleoperation.md)
-- [Vision language Action](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/general-policy/vision-language-action.md)
-
-
+- [Perception and State Estimation](skills/perception.md)
+- [Navigation](skills/navigation.md)
+- [Locomotion](skills/locomotion.md)
+- [Running](skills/running.md)
+- [Standing Up and Fall Recovery](skills/stand-up.md)
+- [Reactive Safety](skills/reactive-safety.md)
+- [Manipulation](skills/manipulation.md)
+- [Loco-Manipulation](skills/loco-manipulation.md)
+- [Humanoid Scene Interaction](skills/humanoid-scene-interaction.md)
 
 ### Tasks
 
-- [Motion Tracking](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/tasks/motion-tracking.md)
-- [Multi Agent Interaction](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/tasks/multi-agent-interaction.md)
-- [Sports Games](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/tasks/sports-games.md)
-- [Teleoperation](https://github.com/Evan-wyl/humanoid-robot-intelligence/blob/master/tasks/teleoperation.md)
+- [Multi-Agent Interaction](tasks/multi-agent-interaction.md)
+- [Sports Games](tasks/sports-games.md)
 
+### Transfer
 
+- [Sim-to-Real](transfer/sim-to-real.md)
+- [Real-to-Sim-to-Real](transfer/real-to-sim-to-real.md)
+- [Cross-Embodiment Transfer](transfer/cross-embodiment-transfer.md)
+
+### Embodiment
+
+- [Body and Control Co-Design](embodiment/body-control-co-design.md)
+
+### Evaluation and reviews
+
+- [Benchmarks](evaluation/benchmarks.md)
+- [Surveys](evaluation/surveys.md)
+
+## Maintaining the collection
+
+See [AGENTS.md](AGENTS.md) for topic boundaries, source verification and local checks. The [catalog review](docs/catalog-review.md) records the scope and exceptions of the December 2026 audit.
 
 ## Star History
 
-<div align="center">
-  <img src="https://api.star-history.com/svg?repos=Evan-wyl/humanoid-robot-intelligence&type=Date)](https://star-history.com/#Evan-wyl/humanoid-robot-intelligence&Date" />
-</div>
+[![Star History](https://api.star-history.com/svg?repos=Evan-wyl/humanoid-robot-intelligence&type=Date)](https://star-history.com/#Evan-wyl/humanoid-robot-intelligence&Date)

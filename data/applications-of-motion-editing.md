@@ -1,4 +1,6 @@
-## Applications of Motion Editing 
+## Applications of Motion Editing
+
+> These papers use motion editing within a larger control system, such as adapting a reference during tracking or teleoperation. For methods that develop the editing operation itself, see [Motion Editing](motion-editing.md).
 
 ### 2025
 

@@ -1,14 +1,16 @@
-## Cross Embodiment Transfer
+## Cross-Embodiment Transfer
+
+> These papers study how policies, representations and skills transfer between robots with different bodies or action spaces. For mapping individual motion sequences between bodies, see [Motion Retargeting](../data/motion-retargeting.md).
 
 ### 2026
 
 [2026] [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289)
 
-[2026] [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
+[2026] [Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)
 
 [2026] [MotionSkill: From Bipedal Motion Video to Control across Embodiments](https://arxiv.org/abs/2611.16346)
 
-[2026] [Morphology-Conditioned World Model and Policy Sharing Across Humanoids](https://lzyang2000.github.io/morphmimic/static/morphmimic.pdf)
+[2026] [MorphMimic: Morphology-Conditioned World Model and Policy Sharing Across Humanoids](https://lzyang2000.github.io/morphmimic/static/morphmimic.pdf)
 
 [2026] [MimicAll: Structured Embodiment Conditioning for Cross-Humanoid Whole-Body Motion Tracking](https://arxiv.org/abs/2610.33508)
 
@@ -28,7 +30,7 @@
 
 ### 2025
 
-[2025] [Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1](https://arxiv.org/abs/2512.01358)
+[2025] [Contact-Aware Modality Augmentation for Fine-Tuning Robot Foundation Policies](https://arxiv.org/abs/2512.01358)
 
 [2025] [H-Zero: Cross-Humanoid Locomotion Pretraining Enables Few-shot Novel Embodiment Transfer](https://arxiv.org/abs/2512.00971)
 

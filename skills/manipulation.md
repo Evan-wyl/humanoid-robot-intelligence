@@ -1,12 +1,14 @@
 ## Manipulation
 
+> These papers study how humanoids reach, grasp and handle objects using arms, hands and sensory feedback. For tasks that also require coordinated stepping, see [Loco-Manipulation](loco-manipulation.md).
+
 ### 2026
+
+[2026] [ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning](https://arxiv.org/abs/2606.17011)
 
 [2026] [OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation](https://arxiv.org/abs/2612.16075)
 
 [2026] [Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation](https://arxiv.org/abs/2612.03218)
-
-[2026] [HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026)
 
 [2026] [WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception](https://arxiv.org/abs/2611.41697)
 
@@ -34,11 +36,7 @@
 
 [2026] [Handroid: Bridging Dexterous Hand and Humanoid](https://arxiv.org/abs/2607.16187)
 
-[2026] [Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory](https://arxiv.org/abs/2606.31037)
-
 [2026] [WristMimic: Full-Body Humanoid Control with Wrist-Guided Manipulation](https://arxiv.org/abs/2607.06438)
-
-[2026] [ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning](https://arxiv.org/abs/2606.17011)
 
 [2026] [BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2605.03452)
 
@@ -52,17 +50,15 @@
 
 [2026] [FAME: Force-Adaptive RL for Expanding the Manipulation Envelope of a Full-Scale Humanoid](https://arxiv.org/abs/2603.08961)
 
-[2026] [Humanoid Manipulation Interface: Humanoid Whole-Body Manipulation from Robot-Free Demonstrations](https://arxiv.org/abs/2602.06643)
+[2026] [HuMI: Humanoid Whole-Body Manipulation from Humanoid-Free Demonstrations](https://arxiv.org/abs/2602.06643)
 
 [2026] [Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation](https://arxiv.org/abs/2601.09031)
 
-
-
 ### 2025
 
-[2025] [Coordinated Humanoid Manipulation with Choice Policies](https://arxiv.org/abs/2512.25072)
+[2025] [Contact-Aware Modality Augmentation for Fine-Tuning Robot Foundation Policies](https://arxiv.org/abs/2512.01358)
 
-[2025] [Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1](https://arxiv.org/abs/2512.01358)
+[2025] [Coordinated Humanoid Manipulation with Choice Policies](https://arxiv.org/abs/2512.25072)
 
 [2025] [CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding](https://arxiv.org/abs/2512.01022)
 
@@ -84,17 +80,13 @@
 
 [2025] [Robot Drummer: Learning Rhythmic Skills for Humanoid Drumming](https://arxiv.org/abs/2507.11498)
 
-[2025] [HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning](https://arxiv.org/abs/2507.00833)
-
 [2025] [Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation](https://arxiv.org/abs/2503.24361)
 
 [2025] [Humanoid Policy ~ Human Policy](https://arxiv.org/abs/2503.13441)
 
-[2025] [Humanoids in Hospitals: A Technical Study of Humanoid Surrogates for Dexterous Medical Interventions](https://arxiv.org/abs/2503.12725v1)
+[2025] [Humanoids in Hospitals: A Technical Study of Humanoid Robot Surrogates for Dexterous Medical Interventions](https://arxiv.org/abs/2503.12725)
 
 [2025] [Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids](https://arxiv.org/abs/2502.20396)
-
-
 
 ### 2024
 

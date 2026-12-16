@@ -1,6 +1,12 @@
 ## Locomotion
 
+> These papers study how legged robots walk, balance and traverse uneven terrain. For choosing a route to a destination, see [Navigation](navigation.md). For high-speed gaits, see [Running](running.md).
+
 ### 2026
+
+[2026] [Scalable and General Whole-Body Control for Cross-Humanoid Locomotion](https://arxiv.org/abs/2602.05791)
+
+[2026] [Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control](https://arxiv.org/abs/2601.21363)
 
 [2026] [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247)
 
@@ -74,7 +80,7 @@
 
 [2026] [CAP: Continuously Adaptive Perception-Blind Humanoid Locomotion via Learned Denoising](https://arxiv.org/abs/2609.11553)
 
-[2026] [Learning Terrain-Adaptive Humanoid Locomotion on Granular Terrain](https://arxiv.org/abs/2609.10286)
+[2026] [GM-Loco: Terrain-Adaptive Humanoid Locomotion on Granular Media](https://arxiv.org/abs/2609.10286)
 
 [2026] [World-Model-Augmented Visual Locomotion for Humanoids on Foothold-Constrained Terrain](https://arxiv.org/abs/2609.02542)
 
@@ -106,13 +112,13 @@
 
 [2026] [ADAPT: Analytical Disturbance-Aware Policy Training for Humanoid Locomotion](https://arxiv.org/abs/2606.16542)
 
-[2026] [GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains](https://arxiv.org/abs/2606.10449) 
+[2026] [GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains](https://arxiv.org/abs/2606.10449)
 
-[2026] [T-GMP: Terrain-conditioned Generative Motion Priors for Versatile and Natural Humanoid Locomotion](https://arxiv.org/abs/2606.06944) 
+[2026] [T-GMP: Terrain-conditioned Generative Motion Priors for Versatile and Natural Humanoid Locomotion](https://arxiv.org/abs/2606.06944)
 
-[2026] [Predictive Style Matching: Natural and Robust Humanoid Locomotion](https://arxiv.org/abs/2606.07083) 
+[2026] [Predictive Style Matching: Natural and Robust Humanoid Locomotion](https://arxiv.org/abs/2606.07083)
 
-[2026] [Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking](https://arxiv.org/abs/2606.08253) 
+[2026] [Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking](https://arxiv.org/abs/2606.08253)
 
 [2026] [MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds](https://arxiv.org/abs/2606.10288)
 
@@ -122,7 +128,7 @@
 
 [2026] [CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation](https://arxiv.org/abs/2606.04718)
 
-[2026] [SSR: Scaling Surefooted and Symmetric Humanoid Traversal to the Open World](https://arxiv.org/abs/2605.30770)
+[2026] [SSR: Scaling Surefooted and Symmetric Humanoid Traversal Toward the Open World](https://arxiv.org/abs/2605.30770)
 
 [2026] [Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion](https://arxiv.org/abs/2606.00637)
 
@@ -154,8 +160,6 @@
 
 [2026] [SCDP: Learning Humanoid Locomotion from Partial Observations via Mixed-Observation Distillation](https://arxiv.org/abs/2603.09574)
 
-[2026] [Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization](https://arxiv.org/abs/2603.09956)
-
 [2026] [Omnidirectional Humanoid Locomotion on Stairs via Unsafe Stepping Penalty and Sparse LiDAR Elevation Mapping](https://arxiv.org/abs/2603.07928)
 
 [2026] [GeoLoco: Leveraging 3D Geometric Priors from Visual Foundation Model for Robust RGB-Only Humanoid Locomotion](https://arxiv.org/abs/2603.07624)
@@ -182,15 +186,11 @@
 
 [2026] [A Hybrid Autoencoder for Robust Heightmap Generation from Fused Lidar and Depth Data for Humanoid Robot Locomotion](https://arxiv.org/abs/2602.05855)
 
-[2026] [Scalable and General Whole-Body Control for Cross-Humanoid Locomotion](https://arxiv.org/abs/2602.05791)
-
-[2026] [Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control](https://arxiv.org/abs/2601.21363)
-
 [2026] [Collision-Free Humanoid Traversal in Cluttered Indoor Scenes](https://arxiv.org/abs/2601.16035)
 
 [2026] [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://arxiv.org/abs/2601.10365)
 
-[2026] [AME-2: Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://arxiv.org/abs/2601.08485)
+[2026] [Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://arxiv.org/abs/2601.08485)
 
 [2026] [LSWM: A Long–Short History World Model for Bipedal Locomotion via Reinforcement Learning](https://www.mdpi.com/2313-7673/11/1/40)
 
@@ -200,23 +200,19 @@
 
 [2026] [Hiking in the Wild: A Scalable Perceptive Parkour Framework for Humanoids](https://arxiv.org/abs/2601.07718)
 
-
+[2026] [Locomotion Beyond Feet](https://arxiv.org/abs/2601.03607)
 
 ### 2025
 
-[2025] [Locomotion Beyond Feet](https://arxiv.org/abs/2601.03607)
+[2025] [H-Zero: Cross-Humanoid Locomotion Pretraining Enables Few-shot Novel Embodiment Transfer](https://arxiv.org/abs/2512.00971)
 
 [2025] [E-SDS: Environment-aware See it, Do it, Sorted - Automated Environment-Aware Reinforcement Learning for Humanoid Locomotion](https://arxiv.org/abs/2512.16446)
 
 [2025] [Learning Terrain Aware Bipedal Locomotion via Reduced Dimensional Perceptual Representations](https://arxiv.org/abs/2512.12993)
 
-[2025] [H-Zero: Cross-Humanoid Locomotion Pretraining Enables Few-shot Novel Embodiment Transfer](https://arxiv.org/abs/2512.00971)
-
 [2025] [Learning Sim-to-Real Humanoid Locomotion in 15 Minutes](https://arxiv.org/abs/2512.01996)
 
 [2025] [Human Imitated Bipedal Locomotion with Frequency Based Gait Generator Network](https://arxiv.org/abs/2511.17387)
-
-[2025] [AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion](https://arxiv.org/abs/2511.18857)
 
 [2025] [Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains](https://arxiv.org/abs/2511.14625)
 
@@ -226,7 +222,7 @@
 
 [2025] [Heuristic Step Planning for Learning Dynamic Bipedal Locomotion: A Comparative Study of Model-Based and Model-Free Approaches](https://arxiv.org/abs/2511.00840)
 
-[2025] [One-shot Humanoid Whole-body Motion Learning](https://arxiv.org/abs/2510.25241)
+[2025] [One-shot Adaptation of Humanoid Whole-body Motion with Walking Priors](https://arxiv.org/abs/2510.25241)
 
 [2025] [GaussGym: An open-source real-to-sim framework for learning locomotion from pixels](https://arxiv.org/abs/2510.15352)
 
@@ -246,7 +242,7 @@
 
 [2025] [Learning to Walk in Costume: Adversarial Motion Priors for Aesthetically Constrained Humanoids](https://arxiv.org/abs/2509.05581)
 
-[2025] [Traversing Narrow Paths: A Two-Stage Reinforcement Learning Framework for Robust and Safe Humanoid Walking](https://arxiv.org/abs/2508.20661)
+[2025] [Physics-Guided Residual Reinforcement Learning for Humanoid Narrow-Path Traversal](https://arxiv.org/abs/2508.20661)
 
 [2025] [No More Marching: Learning Humanoid Locomotion for Short-Range SE(2) Targets](https://arxiv.org/abs/2508.14098)
 
@@ -260,9 +256,9 @@
 
 [2025] [Achieving Precise and Reliable Locomotion with Differentiable Simulation-Based System Identification](https://arxiv.org/abs/2508.04696)
 
-[2025] [Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy](https://www.arxiv.org/abs/2508.01247)
+[2025] [Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy](https://arxiv.org/abs/2508.01247)
 
-[2025] [BarlowWalk: Self-supervised Representation Learning for Legged Robot Terrain-adaptive Locomotion](https://www.arxiv.org/abs/2508.00939)
+[2025] [BarlowWalk: Self-supervised Representation Learning for Legged Robot Terrain-adaptive Locomotion](https://arxiv.org/abs/2508.00939)
 
 [2025] [Constrained Style Learning from Imperfect Demonstrations under Task Optimality](https://arxiv.org/abs/2507.09371)
 
@@ -294,13 +290,11 @@
 
 [2025] [Think on your feet: Seamless Transition between Human-like Locomotion in Response to Changing Commands](https://arxiv.org/abs/2502.18901)
 
-
+[2025] [Adapting Humanoid Locomotion over Challenging Terrain via Two-Phase Training](https://proceedings.mlr.press/v270/cui25a.html)
 
 ### 2024
 
 [2024] [Learning Humanoid Locomotion with Perceptive Internal Model](https://arxiv.org/abs/2411.14386)
-
-[2024] [Adapting Humanoid Locomotion over Challenging Terrain via Two-Phase Training](https://openreview.net/pdf?id=O0oK2bVist)
 
 [2024] [Advancing Humanoid Locomotion: Mastering Challenging Terrains with Denoising World Model Learning](https://arxiv.org/abs/2408.14472)
 
@@ -314,15 +308,11 @@
 
 [2024] [Reinforcement Learning for Versatile, Dynamic, and Robust Bipedal Locomotion Control](https://arxiv.org/abs/2401.16889)
 
-[2024] [Humanoid Parkour Learning](https://arxiv.org/abs/2406.10759)
-
 [2024] [Robust Locomotion Policy With Adaptive Lipschitz Constraint for Legged Robots](https://ieeexplore.ieee.org/document/10767293)
 
 [2024] [Humanoid Locomotion as Next Token Prediction](https://arxiv.org/abs/2402.19469)
 
 [2024] [Morphological Symmetries in Robotics](https://arxiv.org/abs/2402.15552)
-
-
 
 ### 2023
 
@@ -338,13 +328,9 @@
 
 [2023] [Learning Gait-conditioned Bipedal Locomotion with Motor Adaptation](https://ieeexplore.ieee.org/document/10375167)
 
-
-
 ### 2022
 
 [2022] [Imitate and Repurpose: Learning Reusable Robot Movement Skills From Human and Animal Behaviors](https://arxiv.org/abs/2203.17138)
-
-
 
 ### 2021
 
