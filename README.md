@@ -20,21 +20,30 @@ Browse by research contribution. Start with [Surveys](evaluation/surveys.md) for
 
 ### Models
 
+These papers study the representations and predictive models that robots learn and reuse across tasks.
+
 - [Behavior Foundation Models](models/behavior-foundation-models.md)
 - [Vision-Language-Action Models](models/vision-language-action.md)
 - [World Models](models/world-models.md)
 - [World-Action Models](models/world-action-models.md)
 - [Generalist](models/generalist.md)
 
+### Policies
+
+These papers study how robots use goals, observations and demonstrations to choose actions or generate motion sequences.
+
+- [Autonomous Policy](policies/autonomous-policy.md)
+- [Motion Generation](policies/motion-generation.md)
+- [Whole-Body Intelligence](policies/whole-body-intelligence.md)
+
 ### Control
 
-- [Motion Generation](control/motion-generation.md)
+These papers study how robots execute commands, track reference motions and coordinate their bodies over time.
+
 - [Motion Tracking](control/motion-tracking.md)
 - [Whole-Body Control](control/whole-body-control.md)
 - [Teleoperation](control/teleoperation.md)
-- [Autonomous Policy](control/autonomous-policy.md)
 - [Long-Horizon Control](control/long-horizon-control.md)
-- [Whole-Body Intelligence](control/whole-body-intelligence.md)
 
 ### Robot skills
 
@@ -67,6 +76,24 @@ Browse by research contribution. Start with [Surveys](evaluation/surveys.md) for
 
 - [Benchmarks](evaluation/benchmarks.md)
 - [Surveys](evaluation/surveys.md)
+
+## Browse by architecture
+
+This second index groups selected papers by the role a component plays and how the system connects its components. S0, S1 and S2 are functional labels used here. Individual papers may use different names or combine roles.
+
+- [System 0 — Reactive Control](architectures/system-0.md)
+- [System 1 — Action Generation](architectures/system-1.md)
+- [System 2 — Task Reasoning and Planning](architectures/system-2.md)
+- [Hierarchical Architectures](architectures/hierarchical-architecture.md)
+- [End-to-End Architectures](architectures/end-to-end-architecture.md)
+
+In [TWIST2](https://arxiv.org/html/2511.02832v1), a visual policy generates motion commands during autonomous operation (S1). During teleoperation a person supplies those commands. The same controller tracks them in both modes (S0).
+
+In [multi-step humanoid manipulation](https://arxiv.org/abs/2506.22827), a vision-language planner selects a skill and monitors completion (S2). The skill policy produces whole-body targets (S1), and a feedback controller tracks them (S0).
+
+[FRAMES](https://arxiv.org/abs/2609.22538) shows how S2 responds when execution goes wrong. A planner selects a subtask, and a monitor checks the result using camera views and robot feedback. If the skill fails, the monitor stops it and sends evidence back to the planner.
+
+[GR00T N1](https://arxiv.org/abs/2503.14734) illustrates how the two views overlap. Its vision-language and action modules have distinct roles within a jointly trained model.
 
 ## Maintaining the collection
 

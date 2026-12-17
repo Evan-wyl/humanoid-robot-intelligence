@@ -1,6 +1,6 @@
 ## Motion Generation
 
-> These papers synthesize motion sequences from inputs such as language, goals or scene geometry. For learning to follow an existing sequence, see [Motion Tracking](motion-tracking.md).
+> These papers synthesize motion sequences from inputs such as language, goals or scene geometry. For learning to follow an existing sequence, see [Motion Tracking](../control/motion-tracking.md).
 
 ### 2026
 

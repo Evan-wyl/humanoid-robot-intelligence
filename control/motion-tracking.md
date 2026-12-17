@@ -1,6 +1,6 @@
 ## Motion Tracking
 
-> These papers train controllers to follow reference poses or trajectories while maintaining balance and responding to disturbances. For adapting the reference to a different body, see [Motion Retargeting](../data/motion-retargeting.md).
+> These papers train controllers to follow reference poses or trajectories while maintaining balance and responding to disturbances. For synthesizing a reference, see [Motion Generation](../policies/motion-generation.md). For adapting the reference to a different body, see [Motion Retargeting](../data/motion-retargeting.md).
 
 ### 2026
 

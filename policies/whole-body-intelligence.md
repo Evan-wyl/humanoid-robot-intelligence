@@ -1,6 +1,6 @@
 ## Whole-Body Intelligence
 
-> These papers study how humanoids learn to perform whole-body tasks from human experience, including video demonstrations. For coordinating joints, balance and contact forces, see [Whole-Body Control](whole-body-control.md).
+> These papers study how humanoids learn to perform whole-body tasks from human experience, including video demonstrations. For coordinating joints, balance and contact forces, see [Whole-Body Control](../control/whole-body-control.md).
 
 ### 2026
 

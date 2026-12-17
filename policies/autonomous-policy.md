@@ -1,6 +1,6 @@
 ## Autonomous Policy
 
-> How can a humanoid choose and execute actions from a goal and its own observations? These papers study autonomous planning, decision-making and skill execution. For continuous human guidance, see [Teleoperation](teleoperation.md).
+> How can a humanoid choose and execute actions from a goal and its own observations? These papers study autonomous planning, decision-making and skill execution. For continuous human guidance, see [Teleoperation](../control/teleoperation.md).
 
 ### 2026
 

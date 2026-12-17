@@ -31,7 +31,7 @@ The [thesis](https://arxiv.org/abs/2606.26425) and [paper](https://arxiv.org/abs
 
 The review focused on overlapping topics and candidate misclassifications using titles and selected abstracts. It did not include a full-text review of every work.
 
-- Consolidated tracking and teleoperation under control and multi-agent interaction under tasks. Removed the 11 root-level forwarding pages after verifying their destinations and internal links.
+- Consolidated tracking and teleoperation under control and multi-agent interaction under tasks. Removed 11 root-level and 11 nested forwarding pages after checking their destinations and internal links. The former `general-policy/` topics now live in `models/`, `policies/` and `control/`.
 - Separated human motion recovery from editing. [Argus](https://arxiv.org/abs/2611.35124) measures human movement. [PRIMO](https://arxiv.org/abs/2609.23610) estimates robot motion and belongs with perception.
 - Separated training example generation from policy motion synthesis. [HuGEM](https://arxiv.org/abs/2612.05026) provides demonstrations, while [CoHuB](https://arxiv.org/abs/2609.34782) provides an evaluation environment.
 - Kept cross-listings for independent contributions such as the dataset and evaluation protocol in [LocoMan](https://arxiv.org/abs/2612.01678).

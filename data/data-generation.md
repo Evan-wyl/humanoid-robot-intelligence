@@ -1,6 +1,6 @@
 ## Training Data Generation
 
-> These papers generate demonstrations, videos and task variations to train humanoid policies. For models that synthesize the motion a robot should perform, see [Motion Generation](../control/motion-generation.md).
+> These papers generate demonstrations, videos and task variations to train humanoid policies. For models that synthesize the motion a robot should perform, see [Motion Generation](../policies/motion-generation.md).
 
 ### 2026
 

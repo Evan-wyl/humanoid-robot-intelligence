@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-TOPIC_DIRS = {"data", "models", "control", "skills", "tasks", "transfer", "embodiment", "evaluation"}
+TOPIC_DIRS = {"data", "models", "policies", "control", "skills", "tasks", "transfer", "embodiment", "evaluation", "architectures"}
 ENTRY = re.compile(r"\[(\d{4})\] \[([^\]]+)\]\((https://[^\s]+)\)")
 ARXIV = re.compile(r"https://arxiv\.org/abs/(\d{4}\.\d{4,5})")
 
@@ -49,6 +49,8 @@ def main():
     args = parser.parse_args()
     errors = []
     records = {}
+    primary_urls = set()
+    architecture_urls = set()
     papers = {}
     index = (ROOT / "README.md").read_text(encoding="utf-8")
     topics = set()
@@ -69,8 +71,6 @@ def main():
                 if not target.is_relative_to(ROOT / "docs"):
                     links.append((name, target))
         if name in {"README.md", "AGENTS.md"} or name.startswith("docs/"):
-            continue
-        if re.fullmatch(r"## [^\n]+\n\nThis list has moved to \[[^\]]+\]\([^)]+\.md\)\.\n?", body):
             continue
         topics.add(path)
         if path.parent.parent != ROOT or path.parent.name not in TOPIC_DIRS:
@@ -111,10 +111,16 @@ def main():
             if url in seen:
                 errors.append(f"{pos} duplicate URL")
             seen.add(url)
+            if path.parent.name == "architectures":
+                architecture_urls.add(url)
+            else:
+                primary_urls.add(url)
             if records.setdefault(url, line) != line:
                 errors.append(f"{pos} inconsistent cross-listing for {url}")
         if not seen:
             errors.append(f"{name} contains no papers")
+    for url in sorted(architecture_urls - primary_urls):
+        errors.append(f"Architecture entry missing a primary topic: {url}")
     for source, target in links:
         if target not in topics:
             errors.append(f"{source} must link directly to an active topic instead of {target}")
